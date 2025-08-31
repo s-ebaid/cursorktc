@@ -1,0 +1,22 @@
+{
+  "watch": [
+    ".",
+    "../"
+  ],
+  "ext": "js,json",
+  "ignore": [
+    "node_modules",
+    "uploads",
+    "database/*.db",
+    "logs",
+    "*.log"
+  ],
+  "env": {
+    "NODE_ENV": "development"
+  },
+  "exec": "node index.js",
+  "restartable": "rs",
+  "verbose": true,
+  "colours": true,
+  "delay": 1000
+}
